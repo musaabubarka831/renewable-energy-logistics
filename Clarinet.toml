@@ -1,7 +1,7 @@
 [project]
 name = 'renewable-energy-logistics'
-description = ''
-authors = []
+description = 'Smart contracts for renewable energy component logistics and installation coordination'
+authors = ['Renewable Energy Logistics Team']
 telemetry = true
 cache_dir = './.cache'
 requirements = []
